@@ -1,0 +1,29 @@
+# Build artifacts / binaries — never commit the compiled EXE
+*.exe
+build/
+dist/
+*.spec
+
+# Config with environment-specific paths
+config.json
+
+# Logs and backups
+*.log
+*.reg
+RDP-Fix-*.txt
+RDS-Fix-*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Server lists (may contain internal hostnames)
+*servers*.txt
